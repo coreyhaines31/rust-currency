@@ -1,10 +1,19 @@
 //! ISO 4217 currency lookup, minor units, exact rounding, and locale-aware amount formatting.
 //!
-//! The data is compiled in, so nothing is read from disk or the network at run time.
+//! All arithmetic is exact base-10 [`Decimal`] arithmetic; nothing uses binary floats. The
+//! data is compiled in, so nothing is read from disk or the network at run time.
 
+mod amount;
 mod data;
+mod decimal;
 
 use std::fmt;
+
+pub use amount::{
+    default_rounding, from_minor, parse_amount, parse_rounding, round, round_with, rounding_names,
+    to_minor, to_minor_rounded,
+};
+pub use decimal::{Decimal, Rounding};
 
 /// What kind of code an entry is.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
