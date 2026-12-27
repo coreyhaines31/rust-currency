@@ -14,4 +14,8 @@ include = ["src/**", "tests/**", "data/**", "LICENSE", "README.md"]
 name = "currency"
 path = "src/lib.rs"
 
+[[bin]]
+name = "currency"
+path = "src/main.rs"
+
 [dependencies]
