@@ -1,0 +1,178 @@
+# code	numeric	minor_units	kind	name
+AED	784	2	circulating	United Arab Emirates Dirham
+AFN	971	2	circulating	Afghan Afghani
+ALL	008	2	circulating	Albanian Lek
+AMD	051	2	circulating	Armenian Dram
+AOA	973	2	circulating	Angolan Kwanza
+ARS	032	2	circulating	Argentine Peso
+AUD	036	2	circulating	Australian Dollar
+AWG	533	2	circulating	Aruban Florin
+AZN	944	2	circulating	Azerbaijani Manat
+BAM	977	2	circulating	Bosnia-Herzegovina Convertible Mark
+BBD	052	2	circulating	Barbadian Dollar
+BDT	050	2	circulating	Bangladeshi Taka
+BHD	048	3	circulating	Bahraini Dinar
+BIF	108	0	circulating	Burundian Franc
+BMD	060	2	circulating	Bermudan Dollar
+BND	096	2	circulating	Brunei Dollar
+BOB	068	2	circulating	Bolivian Boliviano
+BOV	984	2	fund	Bolivian Mvdol
+BRL	986	2	circulating	Brazilian Real
+BSD	044	2	circulating	Bahamian Dollar
+BTN	064	2	circulating	Bhutanese Ngultrum
+BWP	072	2	circulating	Botswanan Pula
+BYN	933	2	circulating	Belarusian Ruble
+BZD	084	2	circulating	Belize Dollar
+CAD	124	2	circulating	Canadian Dollar
+CDF	976	2	circulating	Congolese Franc
+CHE	947	2	fund	WIR Euro
+CHF	756	2	circulating	Swiss Franc
+CHW	948	2	fund	WIR Franc
+CLF	990	4	fund	Chilean Unit of Account (UF)
+CLP	152	0	circulating	Chilean Peso
+CNY	156	2	circulating	Chinese Yuan
+COP	170	2	circulating	Colombian Peso
+COU	970	2	fund	Colombian Real Value Unit
+CRC	188	2	circulating	Costa Rican Colón
+CUP	192	2	circulating	Cuban Peso
+CVE	132	2	circulating	Cape Verdean Escudo
+CZK	203	2	circulating	Czech Koruna
+DJF	262	0	circulating	Djiboutian Franc
+DKK	208	2	circulating	Danish Krone
+DOP	214	2	circulating	Dominican Peso
+DZD	012	2	circulating	Algerian Dinar
+EGP	818	2	circulating	Egyptian Pound
+ERN	232	2	circulating	Eritrean Nakfa
+ETB	230	2	circulating	Ethiopian Birr
+EUR	978	2	circulating	Euro
+FJD	242	2	circulating	Fijian Dollar
+FKP	238	2	circulating	Falkland Islands Pound
+GBP	826	2	circulating	British Pound
+GEL	981	2	circulating	Georgian Lari
+GHS	936	2	circulating	Ghanaian Cedi
+GIP	292	2	circulating	Gibraltar Pound
+GMD	270	2	circulating	Gambian Dalasi
+GNF	324	0	circulating	Guinean Franc
+GTQ	320	2	circulating	Guatemalan Quetzal
+GYD	328	2	circulating	Guyanaese Dollar
+HKD	344	2	circulating	Hong Kong Dollar
+HNL	340	2	circulating	Honduran Lempira
+HTG	332	2	circulating	Haitian Gourde
+HUF	348	2	circulating	Hungarian Forint
+IDR	360	2	circulating	Indonesian Rupiah
+ILS	376	2	circulating	Israeli New Shekel
+INR	356	2	circulating	Indian Rupee
+IQD	368	3	circulating	Iraqi Dinar
+IRR	364	2	circulating	Iranian Rial
+ISK	352	0	circulating	Icelandic Króna
+JMD	388	2	circulating	Jamaican Dollar
+JOD	400	3	circulating	Jordanian Dinar
+JPY	392	0	circulating	Japanese Yen
+KES	404	2	circulating	Kenyan Shilling
+KGS	417	2	circulating	Kyrgyz Som
+KHR	116	2	circulating	Cambodian Riel
+KMF	174	0	circulating	Comorian Franc
+KPW	408	2	circulating	North Korean Won
+KRW	410	0	circulating	South Korean Won
+KWD	414	3	circulating	Kuwaiti Dinar
+KYD	136	2	circulating	Cayman Islands Dollar
+KZT	398	2	circulating	Kazakhstani Tenge
+LAK	418	2	circulating	Laotian Kip
+LBP	422	2	circulating	Lebanese Pound
+LKR	144	2	circulating	Sri Lankan Rupee
+LRD	430	2	circulating	Liberian Dollar
+LSL	426	2	circulating	Lesotho Loti
+LYD	434	3	circulating	Libyan Dinar
+MAD	504	2	circulating	Moroccan Dirham
+MDL	498	2	circulating	Moldovan Leu
+MGA	969	2	circulating	Malagasy Ariary
+MKD	807	2	circulating	Macedonian Denar
+MMK	104	2	circulating	Myanmar Kyat
+MNT	496	2	circulating	Mongolian Tugrik
+MOP	446	2	circulating	Macanese Pataca
+MRU	929	2	circulating	Mauritanian Ouguiya
+MUR	480	2	circulating	Mauritian Rupee
+MVR	462	2	circulating	Maldivian Rufiyaa
+MWK	454	2	circulating	Malawian Kwacha
+MXN	484	2	circulating	Mexican Peso
+MXV	979	2	fund	Mexican Investment Unit
+MYR	458	2	circulating	Malaysian Ringgit
+MZN	943	2	circulating	Mozambican Metical
+NAD	516	2	circulating	Namibian Dollar
+NGN	566	2	circulating	Nigerian Naira
+NIO	558	2	circulating	Nicaraguan Córdoba
+NOK	578	2	circulating	Norwegian Krone
+NPR	524	2	circulating	Nepalese Rupee
+NZD	554	2	circulating	New Zealand Dollar
+OMR	512	3	circulating	Omani Rial
+PAB	590	2	circulating	Panamanian Balboa
+PEN	604	2	circulating	Peruvian Sol
+PGK	598	2	circulating	Papua New Guinean Kina
+PHP	608	2	circulating	Philippine Peso
+PKR	586	2	circulating	Pakistani Rupee
+PLN	985	2	circulating	Polish Zloty
+PYG	600	0	circulating	Paraguayan Guarani
+QAR	634	2	circulating	Qatari Riyal
+RON	946	2	circulating	Romanian Leu
+RSD	941	2	circulating	Serbian Dinar
+RUB	643	2	circulating	Russian Ruble
+RWF	646	0	circulating	Rwandan Franc
+SAR	682	2	circulating	Saudi Riyal
+SBD	090	2	circulating	Solomon Islands Dollar
+SCR	690	2	circulating	Seychellois Rupee
+SDG	938	2	circulating	Sudanese Pound
+SEK	752	2	circulating	Swedish Krona
+SGD	702	2	circulating	Singapore Dollar
+SHP	654	2	circulating	St. Helena Pound
+SLE	925	2	circulating	Sierra Leonean Leone
+SOS	706	2	circulating	Somali Shilling
+SRD	968	2	circulating	Surinamese Dollar
+SSP	728	2	circulating	South Sudanese Pound
+STN	930	2	circulating	São Tomé & Príncipe Dobra
+SVC	222	2	circulating	Salvadoran Colón
+SYP	760	2	circulating	Syrian Pound
+SZL	748	2	circulating	Swazi Lilangeni
+THB	764	2	circulating	Thai Baht
+TJS	972	2	circulating	Tajikistani Somoni
+TMT	934	2	circulating	Turkmenistani Manat
+TND	788	3	circulating	Tunisian Dinar
+TOP	776	2	circulating	Tongan Paʻanga
+TRY	949	2	circulating	Turkish Lira
+TTD	780	2	circulating	Trinidad & Tobago Dollar
+TWD	901	2	circulating	New Taiwan Dollar
+TZS	834	2	circulating	Tanzanian Shilling
+UAH	980	2	circulating	Ukrainian Hryvnia
+UGX	800	0	circulating	Ugandan Shilling
+USD	840	2	circulating	US Dollar
+USN	997	2	fund	US Dollar (Next day)
+UYI	940	0	fund	Uruguayan Peso (Indexed Units)
+UYU	858	2	circulating	Uruguayan Peso
+UYW	927	4	fund	Uruguayan Nominal Wage Index Unit
+UZS	860	2	circulating	Uzbekistani Som
+VED	926	2	circulating	Bolívar Soberano
+VES	928	2	circulating	Venezuelan Bolívar
+VND	704	0	circulating	Vietnamese Dong
+VUV	548	0	circulating	Vanuatu Vatu
+WST	882	2	circulating	Samoan Tala
+XAF	950	0	circulating	Central African CFA Franc
+XAG	961	-	metal	Silver
+XAU	959	-	metal	Gold
+XBA	955	-	special	European Composite Unit
+XBB	956	-	special	European Monetary Unit
+XBC	957	-	special	European Unit of Account (XBC)
+XBD	958	-	special	European Unit of Account (XBD)
+XCD	951	2	circulating	East Caribbean Dollar
+XCG	532	2	circulating	Caribbean Guilder
+XDR	960	-	special	Special Drawing Rights
+XOF	952	0	circulating	West African CFA Franc
+XPD	964	-	metal	Palladium
+XPF	953	0	circulating	CFP Franc
+XPT	962	-	metal	Platinum
+XSU	994	-	special	Sucre
+XTS	963	-	special	Testing Currency Code
+XUA	965	-	special	ADB Unit of Account
+XXX	999	-	special	Unknown Currency
+YER	886	2	circulating	Yemeni Rial
+ZAR	710	2	circulating	South African Rand
+ZMW	967	2	circulating	Zambian Kwacha
+ZWG	924	2	circulating	Zimbabwean Gold
