@@ -164,6 +164,14 @@ impl Decimal {
         }
     }
 
+    /// The amount without its sign.
+    pub(crate) fn abs(self) -> Decimal {
+        Decimal {
+            negative: false,
+            ..self
+        }
+    }
+
     /// The amount with exactly `scale` decimal places, rounding with `mode` when digits are
     /// dropped and padding with zeros when digits are added.
     pub(crate) fn rescale(self, scale: u8, mode: Rounding) -> Result<Decimal, DecimalError> {

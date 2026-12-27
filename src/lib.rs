@@ -1,11 +1,23 @@
 //! ISO 4217 currency lookup, minor units, exact rounding, and locale-aware amount formatting.
 //!
+//! ```
+//! let usd = currency::lookup("usd")?;
+//! let price = currency::parse_amount("12.345")?;
+//! let rounded = currency::round(price, usd)?; // half away from zero
+//! assert_eq!(rounded.to_string(), "12.35");
+//! assert_eq!(currency::to_minor(rounded, usd)?, 1235);
+//! assert_eq!(currency::from_minor(1235, usd)?.to_string(), "12.35");
+//! assert_eq!(currency::format(rounded, usd, currency::Locale::EnUs)?, "$12.35");
+//! # Ok::<(), currency::Error>(())
+//! ```
+//!
 //! All arithmetic is exact base-10 [`Decimal`] arithmetic; nothing uses binary floats. The
 //! data is compiled in, so nothing is read from disk or the network at run time.
 
 mod amount;
 mod data;
 mod decimal;
+mod format;
 
 use std::fmt;
 
@@ -14,6 +26,10 @@ pub use amount::{
     to_minor, to_minor_rounded,
 };
 pub use decimal::{Decimal, Rounding};
+pub use format::{
+    format, format_number, format_with, locale_tags, parse_locale, symbol, Display, FormatOptions,
+    Locale,
+};
 
 /// What kind of code an entry is.
 #[derive(Clone, Copy, Debug, PartialEq, Eq, Hash)]
@@ -147,5 +163,6 @@ mod tests {
         let dir = concat!(env!("CARGO_MANIFEST_DIR"), "/data/");
         let read = |name: &str| std::fs::read_to_string(format!("{dir}{name}")).unwrap();
         assert_eq!(data::CURRENCIES_TSV, read("currencies.tsv"));
+        assert_eq!(data::SYMBOLS_TSV, read("symbols.tsv"));
     }
 }
