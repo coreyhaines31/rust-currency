@@ -1,0 +1,17 @@
+[package]
+name = "currency"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.85"
+description = "ISO 4217 currency lookup, minor units, exact rounding, and locale-aware amount formatting"
+license = "MIT AND Unicode-3.0"
+repository = "https://github.com/coreyhaines31/rust-currency"
+readme = "README.md"
+publish = false
+include = ["src/**", "tests/**", "data/**", "LICENSE", "README.md"]
+
+[lib]
+name = "currency"
+path = "src/lib.rs"
+
+[dependencies]
